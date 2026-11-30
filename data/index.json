@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-11-30-pagi",
+  "date": "2026-11-30",
+  "slot": "pagi",
+  "key": "54:50",
+  "surahName": "Al-Qamar",
+  "seq": 28
+ },
+ {
   "id": "2026-11-30-petang",
   "date": "2026-11-30",
   "slot": "petang",

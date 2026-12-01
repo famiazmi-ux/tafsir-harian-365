@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-01-pagi",
+  "date": "2026-12-01",
+  "slot": "pagi",
+  "key": "22:39",
+  "surahName": "Al-Hajj",
+  "seq": 30
+ },
+ {
   "id": "2026-12-01-petang",
   "date": "2026-12-01",
   "slot": "petang",

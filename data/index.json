@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-02-petang",
+  "date": "2026-12-02",
+  "slot": "petang",
+  "key": "18:95",
+  "surahName": "Al-Kahf",
+  "seq": 31
+ },
+ {
   "id": "2026-12-01-pagi",
   "date": "2026-12-01",
   "slot": "pagi",

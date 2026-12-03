@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-03-petang",
+  "date": "2026-12-03",
+  "slot": "petang",
+  "key": "2:147",
+  "surahName": "Al-Baqarah",
+  "seq": 33
+ },
+ {
   "id": "2026-12-03-pagi",
   "date": "2026-12-03",
   "slot": "pagi",

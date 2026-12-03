@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-04-pagi",
+  "date": "2026-12-04",
+  "slot": "pagi",
+  "key": "36:70",
+  "surahName": "Ya-Sin",
+  "seq": 34
+ },
+ {
   "id": "2026-12-03-petang",
   "date": "2026-12-03",
   "slot": "petang",

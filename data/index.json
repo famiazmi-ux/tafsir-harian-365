@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-05-petang",
+  "date": "2026-12-05",
+  "slot": "petang",
+  "key": "21:7",
+  "surahName": "Al-Anbya",
+  "seq": 35
+ },
+ {
   "id": "2026-12-04-pagi",
   "date": "2026-12-04",
   "slot": "pagi",

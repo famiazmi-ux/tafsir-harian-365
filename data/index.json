@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-06-petang",
+  "date": "2026-12-06",
+  "slot": "petang",
+  "key": "46:18",
+  "surahName": "Al-Ahqaf",
+  "seq": 37
+ },
+ {
   "id": "2026-12-05-pagi",
   "date": "2026-12-05",
   "slot": "pagi",

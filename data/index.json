@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-05-pagi",
+  "date": "2026-12-05",
+  "slot": "pagi",
+  "key": "20:7",
+  "surahName": "Taha",
+  "seq": 36
+ },
+ {
   "id": "2026-12-05-petang",
   "date": "2026-12-05",
   "slot": "petang",

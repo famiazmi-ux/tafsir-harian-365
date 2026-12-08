@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-08-pagi",
+  "date": "2026-12-08",
+  "slot": "pagi",
+  "key": "75:25",
+  "surahName": "Al-Qiyamah",
+  "seq": 42
+ },
+ {
   "id": "2026-12-08-petang",
   "date": "2026-12-08",
   "slot": "petang",

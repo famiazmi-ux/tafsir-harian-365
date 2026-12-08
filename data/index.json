@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-09-petang",
+  "date": "2026-12-09",
+  "slot": "petang",
+  "key": "80:4",
+  "surahName": "'Abasa",
+  "seq": 43
+ },
+ {
   "id": "2026-12-08-pagi",
   "date": "2026-12-08",
   "slot": "pagi",

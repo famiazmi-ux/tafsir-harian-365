@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-10-pagi",
+  "date": "2026-12-10",
+  "slot": "pagi",
+  "key": "99:1",
+  "surahName": "Az-Zalzalah",
+  "seq": 46
+ },
+ {
   "id": "2026-12-10-petang",
   "date": "2026-12-10",
   "slot": "petang",

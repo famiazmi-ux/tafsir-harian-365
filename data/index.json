@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-10-petang",
+  "date": "2026-12-10",
+  "slot": "petang",
+  "key": "5:57",
+  "surahName": "Al-Ma'idah",
+  "seq": 45
+ },
+ {
   "id": "2026-12-09-pagi",
   "date": "2026-12-09",
   "slot": "pagi",

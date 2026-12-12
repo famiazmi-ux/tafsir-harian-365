@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-12-pagi",
+  "date": "2026-12-12",
+  "slot": "pagi",
+  "key": "66:2",
+  "surahName": "At-Tahrim",
+  "seq": 50
+ },
+ {
   "id": "2026-12-12-petang",
   "date": "2026-12-12",
   "slot": "petang",

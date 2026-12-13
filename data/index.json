@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-13-petang",
+  "date": "2026-12-13",
+  "slot": "petang",
+  "key": "39:71",
+  "surahName": "Az-Zumar",
+  "seq": 51
+ },
+ {
   "id": "2026-12-12-pagi",
   "date": "2026-12-12",
   "slot": "pagi",

@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-13-pagi",
+  "date": "2026-12-13",
+  "slot": "pagi",
+  "key": "53:1",
+  "surahName": "An-Najm",
+  "seq": 52
+ },
+ {
   "id": "2026-12-13-petang",
   "date": "2026-12-13",
   "slot": "petang",

@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-14-pagi",
+  "date": "2026-12-14",
+  "slot": "pagi",
+  "key": "8:8",
+  "surahName": "Al-Anfal",
+  "seq": 54
+ },
+ {
   "id": "2026-12-14-petang",
   "date": "2026-12-14",
   "slot": "petang",

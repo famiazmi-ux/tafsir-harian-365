@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-16-pagi",
+  "date": "2026-12-16",
+  "slot": "pagi",
+  "key": "30:33",
+  "surahName": "Ar-Rum",
+  "seq": 58
+ },
+ {
   "id": "2026-12-16-petang",
   "date": "2026-12-16",
   "slot": "petang",

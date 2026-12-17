@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-17-pagi",
+  "date": "2026-12-17",
+  "slot": "pagi",
+  "key": "4:3",
+  "surahName": "An-Nisa",
+  "seq": 60
+ },
+ {
   "id": "2026-12-17-petang",
   "date": "2026-12-17",
   "slot": "petang",

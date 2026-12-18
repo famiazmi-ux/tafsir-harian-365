@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-19-petang",
+  "date": "2026-12-19",
+  "slot": "petang",
+  "key": "27:32",
+  "surahName": "An-Naml",
+  "seq": 63
+ },
+ {
   "id": "2026-12-18-pagi",
   "date": "2026-12-18",
   "slot": "pagi",

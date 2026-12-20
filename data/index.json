@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-20-petang",
+  "date": "2026-12-20",
+  "slot": "petang",
+  "key": "25:53",
+  "surahName": "Al-Furqan",
+  "seq": 66
+ },
+ {
   "id": "2026-12-20-pagi",
   "date": "2026-12-20",
   "slot": "pagi",

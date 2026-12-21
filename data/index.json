@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-21-pagi",
+  "date": "2026-12-21",
+  "slot": "pagi",
+  "key": "17:72",
+  "surahName": "Al-Isra",
+  "seq": 67
+ },
+ {
   "id": "2026-12-20-petang",
   "date": "2026-12-20",
   "slot": "petang",

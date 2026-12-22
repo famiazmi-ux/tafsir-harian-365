@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-23-petang",
+  "date": "2026-12-23",
+  "slot": "petang",
+  "key": "9:80",
+  "surahName": "At-Tawbah",
+  "seq": 69
+ },
+ {
   "id": "2026-12-22-petang",
   "date": "2026-12-22",
   "slot": "petang",

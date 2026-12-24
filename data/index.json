@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-24-pagi",
+  "date": "2026-12-24",
+  "slot": "pagi",
+  "key": "50:3",
+  "surahName": "Qaf",
+  "seq": 72
+ },
+ {
   "id": "2026-12-24-petang",
   "date": "2026-12-24",
   "slot": "petang",

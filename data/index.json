@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-25-petang",
+  "date": "2026-12-25",
+  "slot": "petang",
+  "key": "37:159",
+  "surahName": "As-Saffat",
+  "seq": 73
+ },
+ {
   "id": "2026-12-24-pagi",
   "date": "2026-12-24",
   "slot": "pagi",

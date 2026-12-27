@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-28-petang",
+  "date": "2026-12-28",
+  "slot": "petang",
+  "key": "23:77",
+  "surahName": "Al-Mu'minun",
+  "seq": 79
+ },
+ {
   "id": "2026-12-27-pagi",
   "date": "2026-12-27",
   "slot": "pagi",

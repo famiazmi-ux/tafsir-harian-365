@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-28-pagi",
+  "date": "2026-12-28",
+  "slot": "pagi",
+  "key": "26:216",
+  "surahName": "Ash-Shu'ara",
+  "seq": 80
+ },
+ {
   "id": "2026-12-28-petang",
   "date": "2026-12-28",
   "slot": "petang",

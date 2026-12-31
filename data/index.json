@@ -1,5 +1,13 @@
 [
  {
+  "id": "2027-01-01-petang",
+  "date": "2027-01-01",
+  "slot": "petang",
+  "key": "57:9",
+  "surahName": "Al-Hadid",
+  "seq": 87
+ },
+ {
   "id": "2026-12-31-pagi",
   "date": "2026-12-31",
   "slot": "pagi",

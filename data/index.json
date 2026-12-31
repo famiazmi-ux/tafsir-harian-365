@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-31-pagi",
+  "date": "2026-12-31",
+  "slot": "pagi",
+  "key": "67:29",
+  "surahName": "Al-Mulk",
+  "seq": 86
+ },
+ {
   "id": "2026-12-31-petang",
   "date": "2026-12-31",
   "slot": "petang",

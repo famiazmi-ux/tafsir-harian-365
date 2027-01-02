@@ -1,5 +1,13 @@
 [
  {
+  "id": "2027-01-03-petang",
+  "date": "2027-01-03",
+  "slot": "petang",
+  "key": "26:196",
+  "surahName": "Ash-Shu'ara",
+  "seq": 90
+ },
+ {
   "id": "2027-01-02-pagi",
   "date": "2027-01-02",
   "slot": "pagi",
